@@ -129,4 +129,6 @@ results/    retrieval and answer results, hand labels, frozen_settings.json
 
 ## Credits and AI assistance
 
-Source pages: MIT Registrar (links above), used as a learning corpus. Libraries: scikit-learn, google-genai, python-dotenv. I used an AI assistant (Claude) as a tutor and for drafting code and the source summaries, then ran, checked and labeled everything myself.
+Source pages: MIT Registrar (links above), used as a learning corpus. Libraries: scikit-learn, google-genai, python-dotenv.
+
+I used an AI assistant for guidance and help drafting code. I ran every script, reviewed the outputs, and checked the answer labels against the source chunks myself.
