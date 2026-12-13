@@ -181,18 +181,18 @@
     "expected_sources": [],
     "top3": [
       {
-        "chunk_id": "S1-C01",
-        "source_id": "S1",
-        "score": 0.0
-      },
-      {
-        "chunk_id": "S1-C02",
-        "source_id": "S1",
-        "score": 0.0
+        "chunk_id": "S2-C03",
+        "source_id": "S2",
+        "score": 0.318
       },
       {
         "chunk_id": "S2-C01",
         "source_id": "S2",
+        "score": 0.114
+      },
+      {
+        "chunk_id": "S1-C01",
+        "source_id": "S1",
         "score": 0.0
       }
     ],
@@ -429,18 +429,18 @@
     "expected_sources": [],
     "top3": [
       {
-        "chunk_id": "S1-C01",
-        "source_id": "S1",
-        "score": 0.0
+        "chunk_id": "S2-C02",
+        "source_id": "S2",
+        "score": 0.171
       },
       {
         "chunk_id": "S2-C01",
         "source_id": "S2",
-        "score": 0.0
+        "score": 0.063
       },
       {
-        "chunk_id": "S2-C02",
-        "source_id": "S2",
+        "chunk_id": "S1-C01",
+        "source_id": "S1",
         "score": 0.0
       }
     ],

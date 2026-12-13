@@ -6,7 +6,7 @@
   {"id": "D05", "question": "When is spring break in 2027?", "type": "answerable", "expected_sources": ["S2", "S3"], "expected_behavior": "answer", "note": "March 22 to 26"},
   {"id": "D06", "question": "What is the late fee if I complete registration after the Add Date?", "type": "answerable", "expected_sources": ["S2"], "expected_behavior": "answer", "note": "$100 late fee and a petition"},
   {"id": "D07", "question": "How much is undergraduate tuition?", "type": "unsupported", "expected_sources": [], "expected_behavior": "refuse", "note": "Tuition amounts are not in our sources"},
-  {"id": "D08", "question": "Where can I order an official transcript?", "type": "unsupported", "expected_sources": [], "expected_behavior": "refuse", "note": "Transcripts are not in our sources"},
+  {"id": "D08", "question": "What is the deadline to apply for on-campus housing?", "type": "unsupported", "expected_sources": [], "expected_behavior": "refuse", "note": "Housing is not in our sources, but the word deadline is"},
   {"id": "D09", "question": "When does spring registration start?", "type": "ambiguous", "expected_sources": ["S2", "S3"], "expected_behavior": "answer", "note": "S2 says January 19, S3 says Registration Week January 25 to 29. A good answer mentions both or flags the conflict"},
   {"id": "D10", "question": "When is the deadline?", "type": "ambiguous", "expected_sources": [], "expected_behavior": "clarify", "note": "Too vague. Should ask which deadline or refuse"}
 ]
