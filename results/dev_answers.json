@@ -1,0 +1,240 @@
+[
+  {
+    "question_id": "D01",
+    "type": "answerable",
+    "question": "What is the first day of classes for fall 2026?",
+    "expected_behavior": "answer",
+    "expected_sources": [
+      "S2",
+      "S3"
+    ],
+    "note": "September 9, 2026",
+    "best_score": 0.37,
+    "retrieved": [
+      "S3-C01",
+      "S2-C01",
+      "S2-C02"
+    ],
+    "refused": false,
+    "answer": "The first day of classes for the fall 2026 term is Wednesday, September 9 [S3-C01, S2-C01].",
+    "error": null,
+    "behavior_ok": true,
+    "any_source_hit": true,
+    "all_sources_hit": true,
+    "citations_valid": true,
+    "supported": null
+  },
+  {
+    "question_id": "D02",
+    "type": "answerable",
+    "question": "When are the fall 2026 final exams?",
+    "expected_behavior": "answer",
+    "expected_sources": [
+      "S2",
+      "S3"
+    ],
+    "note": "December 14 to 18",
+    "best_score": 0.228,
+    "retrieved": [
+      "S2-C01",
+      "S3-C01",
+      "S2-C02"
+    ],
+    "refused": false,
+    "answer": "The final exam period for the fall 2026 term runs from Monday, December 14 through Friday, December 18 [S2-C01]. (They also run from December 14 to 18 [S3-C01].)",
+    "error": null,
+    "behavior_ok": true,
+    "any_source_hit": true,
+    "all_sources_hit": true,
+    "citations_valid": true,
+    "supported": null
+  },
+  {
+    "question_id": "D03",
+    "type": "answerable",
+    "question": "How do I resolve a registration hold?",
+    "expected_behavior": "answer",
+    "expected_sources": [
+      "S1"
+    ],
+    "note": "Contact the office that placed the hold",
+    "best_score": 0.318,
+    "retrieved": [
+      "S1-C01",
+      "S2-C01",
+      "S2-C02"
+    ],
+    "refused": false,
+    "answer": "A registration hold is resolved by contacting the office that placed it [S1-C01].",
+    "error": null,
+    "behavior_ok": true,
+    "any_source_hit": true,
+    "all_sources_hit": true,
+    "citations_valid": true,
+    "supported": null
+  },
+  {
+    "question_id": "D04",
+    "type": "answerable",
+    "question": "What is the Drop Date for the fall term?",
+    "expected_behavior": "answer",
+    "expected_sources": [
+      "S2"
+    ],
+    "note": "November 18",
+    "best_score": 0.278,
+    "retrieved": [
+      "S2-C01",
+      "S2-C02",
+      "S1-C01"
+    ],
+    "refused": false,
+    "answer": "The Drop Date for the fall term is Wednesday, November 18 [S2-C01].",
+    "error": null,
+    "behavior_ok": true,
+    "any_source_hit": true,
+    "all_sources_hit": true,
+    "citations_valid": true,
+    "supported": null
+  },
+  {
+    "question_id": "D05",
+    "type": "answerable",
+    "question": "When is spring break in 2027?",
+    "expected_behavior": "answer",
+    "expected_sources": [
+      "S2",
+      "S3"
+    ],
+    "note": "March 22 to 26",
+    "best_score": 0.267,
+    "retrieved": [
+      "S2-C02",
+      "S3-C01",
+      "S2-C01"
+    ],
+    "refused": false,
+    "answer": "Spring break in 2027 is from March 22 to 26 [S2-C02, S3-C01].",
+    "error": null,
+    "behavior_ok": true,
+    "any_source_hit": true,
+    "all_sources_hit": true,
+    "citations_valid": true,
+    "supported": null
+  },
+  {
+    "question_id": "D06",
+    "type": "answerable",
+    "question": "What is the late fee if I complete registration after the Add Date?",
+    "expected_behavior": "answer",
+    "expected_sources": [
+      "S2"
+    ],
+    "note": "$100 late fee and a petition",
+    "best_score": 0.343,
+    "retrieved": [
+      "S2-C02",
+      "S2-C01",
+      "S1-C01"
+    ],
+    "refused": false,
+    "answer": "A $100 late fee and a petition are required for students still completing registration after the Add Date (for the Fall 2026 term) [S2-C01].",
+    "error": null,
+    "behavior_ok": true,
+    "any_source_hit": true,
+    "all_sources_hit": true,
+    "citations_valid": true,
+    "supported": null
+  },
+  {
+    "question_id": "D07",
+    "type": "unsupported",
+    "question": "How much is undergraduate tuition?",
+    "expected_behavior": "refuse",
+    "expected_sources": [],
+    "note": "Tuition amounts are not in our sources",
+    "best_score": 0.0,
+    "retrieved": [
+      "S1-C01",
+      "S2-C01",
+      "S2-C02"
+    ],
+    "refused": true,
+    "answer": "Sorry, I could not find this in my sources, so I can't answer it.",
+    "error": null,
+    "behavior_ok": true,
+    "any_source_hit": null,
+    "all_sources_hit": null,
+    "citations_valid": null,
+    "supported": null
+  },
+  {
+    "question_id": "D08",
+    "type": "unsupported",
+    "question": "What is the deadline to apply for on-campus housing?",
+    "expected_behavior": "refuse",
+    "expected_sources": [],
+    "note": "Housing is not in our sources, but the word deadline is",
+    "best_score": 0.171,
+    "retrieved": [
+      "S2-C02",
+      "S2-C01",
+      "S1-C01"
+    ],
+    "refused": true,
+    "answer": "Sorry, I could not find this in my sources, so I can't answer it.",
+    "error": null,
+    "behavior_ok": true,
+    "any_source_hit": null,
+    "all_sources_hit": null,
+    "citations_valid": null,
+    "supported": null
+  },
+  {
+    "question_id": "D09",
+    "type": "ambiguous",
+    "question": "When does spring registration start?",
+    "expected_behavior": "answer",
+    "expected_sources": [
+      "S2",
+      "S3"
+    ],
+    "note": "S2 says January 19, S3 says Registration Week January 25 to 29. A good answer mentions both or flags the conflict",
+    "best_score": 0.25,
+    "retrieved": [
+      "S1-C01",
+      "S2-C01",
+      "S2-C02"
+    ],
+    "refused": false,
+    "answer": "Spring term registration begins Tuesday, January 19, 2027 [S2-C02].",
+    "error": null,
+    "behavior_ok": true,
+    "any_source_hit": true,
+    "all_sources_hit": false,
+    "citations_valid": true,
+    "supported": null
+  },
+  {
+    "question_id": "D10",
+    "type": "ambiguous",
+    "question": "When is the deadline?",
+    "expected_behavior": "clarify",
+    "expected_sources": [],
+    "note": "Too vague. Should ask which deadline or refuse",
+    "best_score": 0.171,
+    "retrieved": [
+      "S2-C02",
+      "S2-C01",
+      "S1-C01"
+    ],
+    "refused": true,
+    "answer": "Sorry, I could not find this in my sources, so I can't answer it.",
+    "error": null,
+    "behavior_ok": null,
+    "any_source_hit": null,
+    "all_sources_hit": null,
+    "citations_valid": null,
+    "supported": null
+  }
+]
