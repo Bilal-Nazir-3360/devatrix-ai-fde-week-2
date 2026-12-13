@@ -6,7 +6,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 # Read settings from .env (threshold defaults to 0.1 if not set)
 load_dotenv()
-DEFAULT_THRESHOLD = float(os.getenv("SIMILARITY_THRESHOLD", "0.1"))
+DEFAULT_THRESHOLD = float(os.getenv("SIMILARITY_THRESHOLD", "0.20"))
 
 
 def build_index(chunk_size):

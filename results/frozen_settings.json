@@ -1,0 +1,13 @@
+{
+  "frozen_on": "2026-12-13",
+  "chunk_size_words": 200,
+  "top_k": 3,
+  "similarity_threshold": 0.20,
+  "chosen_using": "development questions only (tests/dev_questions.json)",
+  "evidence": {
+    "chunk_100": {"expected_source_in_top3": "7/7", "lowest_answerable_score": 0.247, "highest_unsupported_score": 0.318, "clean_threshold_exists": false},
+    "chunk_200": {"expected_source_in_top3": "7/7", "lowest_answerable_score": 0.228, "highest_unsupported_score": 0.171, "clean_threshold_exists": true}
+  },
+  "reason": "Chunk size 200 leaves a gap between unsupported (max 0.171) and answerable (min 0.228) scores, so 0.20 refuses unsupported questions without refusing answerable ones. Chunk size 100 has no such gap.",
+  "limits": "Only 2 unsupported dev questions and a narrow gap. Held-out set is the real test."
+}
