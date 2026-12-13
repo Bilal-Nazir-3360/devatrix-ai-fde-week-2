@@ -1,0 +1,23 @@
+{
+  "note": "Unofficial practice assistant. Original pages are linked, not copied.",
+  "sources": [
+    {
+      "source_id": "S1",
+      "title": "MIT Registrar - Registration information",
+      "url": "https://registrar.mit.edu/registration-academics/registration-information",
+      "access_date": "2026-12-13"
+    },
+    {
+      "source_id": "S2",
+      "title": "MIT Registrar - Academic calendar",
+      "url": "https://registrar.mit.edu/calendar",
+      "access_date": "2026-12-13"
+    },
+    {
+      "source_id": "S3",
+      "title": "MIT Registrar - Key dates",
+      "url": "https://registrar.mit.edu/calendar/current-key-dates",
+      "access_date": "2026-12-13"
+    }
+  ]
+}
