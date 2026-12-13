@@ -101,7 +101,7 @@ Results were generated with `gemini-3.5-flash-lite` on the free tier on 2026-12-
 | Answers fully supported (hand-labeled) | 6/7 (1 partial) | 6/6 |
 | Gemini errors | 0 | 0 |
 
-Question mix: development = 7 answerable, 2 unsupported (D08 and one more), 1 ambiguous (D10). Held-out = 6 answerable, 2 unsupported, 2 ambiguous (H09, H10). The ambiguous questions are not counted in the table above, so the held-out table does not show that H10 was refused (see Failures).
+Question mix: development = 6 answerable (D01-D06) plus 1 conflicting-source ambiguous question scored as answerable (D09), 2 unsupported (D07, D08), 1 underspecified ambiguous (D10). Held-out = 6 answerable, 2 unsupported, 2 ambiguous (H09, H10). The ambiguous questions are not counted in the table above, so the held-out table does not show that H10 was refused (see Failures).
 
 "Supported" means every fact in the answer appears in the cited chunks. I checked each answer by hand (`results/*_labels.json`). Ambiguous questions are judged by reading: D10 and H09 asked for clarification or refused (acceptable), H10 failed (below).
 
