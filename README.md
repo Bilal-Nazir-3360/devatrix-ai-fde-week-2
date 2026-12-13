@@ -30,17 +30,19 @@ See `data/source_manifest.json`. To recreate the data, open each page and summar
 
 ## Setup
 
+Python 3.10 or newer is needed. Everything runs on CPU with a free-tier Gemini key.
+
 ~~~powershell
 python -m venv .venv
 .venv\Scripts\activate
 python -m pip install -r requirements.txt
 ~~~
 
-Copy `.env.example` to `.env` and fill in your own free-tier Gemini key and model ID. Never commit `.env`.
+Copy `.env.example` to `.env` and fill in your own free-tier Gemini key. Never commit `.env`.
 
 ~~~
 GEMINI_API_KEY=your_key_here
-GEMINI_MODEL=your_model_id_here
+GEMINI_MODEL=gemini-3.5-flash-lite
 SIMILARITY_THRESHOLD=0.20
 CHUNK_SIZE=200
 ~~~
@@ -66,6 +68,7 @@ Q: When is the last day of classes in fall 2026?
 A: The last day of classes for Fall 2026 is Thursday, December 10 [S3-C01, S2-C01].
 Sources:
     S3-C01 | Fall 2026 key dates / ... | https://registrar.mit.edu/calendar/current-key-dates | accessed 2026-12-13
+    (S2-C01 is also listed in the real output, omitted here for brevity)
 
 Q: What is the deadline to apply for on-campus housing?
    best score: 0.171 | retrieved: S2-C02 S2-C01 S1-C01
@@ -86,6 +89,8 @@ Smaller chunks ranked slightly better, but the housing question (unsupported, 0.
 
 ## Results
 
+Results were generated with `gemini-3.5-flash-lite` on the free tier on 2026-12-13.
+
 | | Development (10) | Held-out (10) |
 |---|---|---|
 | Answerable questions answered | 7/7 | 6/6 |
@@ -96,6 +101,8 @@ Smaller chunks ranked slightly better, but the housing question (unsupported, 0.
 | Answers fully supported (hand-labeled) | 6/7 (1 partial) | 6/6 |
 | Gemini errors | 0 | 0 |
 
+Question mix: development = 7 answerable, 2 unsupported (D08 and one more), 1 ambiguous (D10). Held-out = 6 answerable, 2 unsupported, 2 ambiguous (H09, H10). The ambiguous questions are not counted in the table above, so the held-out table does not show that H10 was refused (see Failures).
+
 "Supported" means every fact in the answer appears in the cited chunks. I checked each answer by hand (`results/*_labels.json`). Ambiguous questions are judged by reading: D10 and H09 asked for clarification or refused (acceptable), H10 failed (below).
 
 Question files: `tests/dev_questions.json`, `tests/heldout_questions.json`. Raw outputs: `results/`.
@@ -103,16 +110,19 @@ Question files: `tests/dev_questions.json`, `tests/heldout_questions.json`. Raw 
 ## Failures
 
 - **D09 (dev), "When does spring registration start?"**: answered with January 19 (supported), but S3 lists Registration Week as January 25 to 29. The S3 chunk was not retrieved, so the conflict was not mentioned. Partial answer.
-- **H10 (held-out), "When do classes start?"**: the right chunks were retrieved, but the best score (0.109) was below the threshold, so a question the sources can answer was refused. TF-IDF cannot link "start" with "first day of classes". I did not fix it after seeing the held-out result, because the settings were frozen.
+- **H10 (held-out), "When do classes start?"**: the question names no term (fall or spring), so the expected behavior was to give both dates or ask which term. The right chunks were retrieved, but the best score (0.109) was below the threshold, so the assistant refused. TF-IDF cannot link "start" with "first day of classes". Counted as a failure. I did not fix it after seeing the held-out result, because the settings were frozen.
 
 ## Known limits
 
 - Only 3 pages, 9 summarized sections, and 10 + 10 questions. The numbers are small-sample evidence, not proof.
+- At 200 words the corpus has only 4 chunks, so the top 3 holds most of it and "expected source in top 3" is an easy test at that size (at 100 words it is 3 of 8). The rank of the expected source and the refusal behavior are the more informative signals.
 - TF-IDF matches words, not meaning, so synonyms are missed ("start" vs "begins").
 - The threshold gap at 200 words is narrow (0.171 vs 0.228). Unsupported questions that share common words (like "deadline") score above zero, so Gemini's `INSUFFICIENT_EVIDENCE` rule is a second safety layer.
 - Questions below the threshold are refused rather than answered with a clarifying question.
 - Dates reflect the pages on 2026-12-13 and may change. Summaries were not checked after that date.
-- Two unsupported questions (D08, H08) were swapped for harder ones before the held-out set was ever run, because the first versions scored exactly 0 and did not test the threshold.
+- Two unsupported questions (D08, H08) were swapped for harder ones before the held-out set was ever run, because the first versions scored exactly 0 and did not test the threshold. No settings were changed because of this swap.
+- No temperature is set, so Gemini answers can vary a little between runs.
+- The free Gemini tier can return temporary "high demand" (503) errors and has rate limits.
 
 ## Future work
 
@@ -121,6 +131,7 @@ Synonym handling or query expansion, a re-ranking step, more unsupported questio
 ## Repository layout
 
 ~~~
+README.md, requirements.txt, .env.example, .gitignore
 src/        chunking.py, retrieval.py, rag.py, evaluation.py, evaluate_answers.py, apply_labels.py, practice.py
 data/       source_manifest.json, excerpts.json, chunks_100.json, chunks_200.json
 tests/      dev_questions.json, heldout_questions.json
@@ -131,4 +142,4 @@ results/    retrieval and answer results, hand labels, frozen_settings.json
 
 Source pages: MIT Registrar (links above), used as a learning corpus. Libraries: scikit-learn, google-genai, python-dotenv.
 
-I used an AI assistant for guidance and help drafting code. I ran every script, reviewed the outputs, and checked the answer labels against the source chunks myself.
+I used AI assistants for guidance and help drafting code. I ran every script, reviewed the outputs, and checked the answer labels against the source chunks myself.
