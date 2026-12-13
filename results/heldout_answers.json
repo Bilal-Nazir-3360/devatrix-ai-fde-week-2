@@ -21,7 +21,8 @@
     "any_source_hit": true,
     "all_sources_hit": true,
     "citations_valid": true,
-    "supported": null
+    "supported": "yes",
+    "label_reason": "September 11 registration deadline is in S2-C01."
   },
   {
     "question_id": "H02",
@@ -45,7 +46,8 @@
     "any_source_hit": true,
     "all_sources_hit": true,
     "citations_valid": true,
-    "supported": null
+    "supported": "yes",
+    "label_reason": "December 1 spring pre-registration start is in S2-C01."
   },
   {
     "question_id": "H03",
@@ -70,7 +72,8 @@
     "any_source_hit": true,
     "all_sources_hit": false,
     "citations_valid": true,
-    "supported": null
+    "supported": "yes",
+    "label_reason": "September 8 Registration Day is in S2-C01. S3 was listed as expected but is not needed, so the all-sources metric is stricter than necessary."
   },
   {
     "question_id": "H04",
@@ -95,7 +98,8 @@
     "any_source_hit": true,
     "all_sources_hit": true,
     "citations_valid": true,
-    "supported": null
+    "supported": "yes",
+    "label_reason": "May 11 last day of spring classes is in S3-C01 and S2-C02."
   },
   {
     "question_id": "H05",
@@ -119,7 +123,8 @@
     "any_source_hit": true,
     "all_sources_hit": true,
     "citations_valid": true,
-    "supported": null
+    "supported": "yes",
+    "label_reason": "February 5, 2027 May degree application deadline is in S2-C02."
   },
   {
     "question_id": "H06",
@@ -143,7 +148,8 @@
     "any_source_hit": true,
     "all_sources_hit": true,
     "citations_valid": true,
-    "supported": null
+    "supported": "yes",
+    "label_reason": "S1-C01 says continuing students pre-register online before meeting their advisor."
   },
   {
     "question_id": "H07",
@@ -165,7 +171,8 @@
     "any_source_hit": null,
     "all_sources_hit": null,
     "citations_valid": null,
-    "supported": null
+    "supported": "n/a",
+    "label_reason": "Correctly refused (score 0.0)."
   },
   {
     "question_id": "H08",
@@ -187,7 +194,8 @@
     "any_source_hit": null,
     "all_sources_hit": null,
     "citations_valid": null,
-    "supported": null
+    "supported": "n/a",
+    "label_reason": "Correctly refused (score 0.171, below threshold 0.20). Narrow margin: it scores like the housing question because of the shared word deadline."
   },
   {
     "question_id": "H09",
@@ -209,7 +217,8 @@
     "any_source_hit": null,
     "all_sources_hit": null,
     "citations_valid": null,
-    "supported": null
+    "supported": "n/a",
+    "label_reason": "Correct behavior: score 0.337 passed the threshold and Gemini asked a clarifying question instead of guessing."
   },
   {
     "question_id": "H10",
@@ -234,6 +243,7 @@
     "any_source_hit": true,
     "all_sources_hit": true,
     "citations_valid": null,
-    "supported": null
+    "supported": "n/a",
+    "label_reason": "FAILURE (false refusal): right chunks S2-C01 and S3-C01 were retrieved, but best score 0.109 was below 0.20, so the answerable question was refused. Cause: vocabulary mismatch between start and first day of classes. Not fixed, because settings are frozen."
   }
 ]

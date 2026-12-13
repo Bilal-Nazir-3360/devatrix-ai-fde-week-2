@@ -1,0 +1,12 @@
+{
+  "H01": {"supported": "yes", "reason": "September 11 registration deadline is in S2-C01."},
+  "H02": {"supported": "yes", "reason": "December 1 spring pre-registration start is in S2-C01."},
+  "H03": {"supported": "yes", "reason": "September 8 Registration Day is in S2-C01. S3 was listed as expected but is not needed, so the all-sources metric is stricter than necessary."},
+  "H04": {"supported": "yes", "reason": "May 11 last day of spring classes is in S3-C01 and S2-C02."},
+  "H05": {"supported": "yes", "reason": "February 5, 2027 May degree application deadline is in S2-C02."},
+  "H06": {"supported": "yes", "reason": "S1-C01 says continuing students pre-register online before meeting their advisor."},
+  "H07": {"supported": "n/a", "reason": "Correctly refused (score 0.0)."},
+  "H08": {"supported": "n/a", "reason": "Correctly refused (score 0.171, below threshold 0.20). Narrow margin: it scores like the housing question because of the shared word deadline."},
+  "H09": {"supported": "n/a", "reason": "Correct behavior: score 0.337 passed the threshold and Gemini asked a clarifying question instead of guessing."},
+  "H10": {"supported": "n/a", "reason": "FAILURE (false refusal): right chunks S2-C01 and S3-C01 were retrieved, but best score 0.109 was below 0.20, so the answerable question was refused. Cause: vocabulary mismatch between start and first day of classes. Not fixed, because settings are frozen."}
+}
