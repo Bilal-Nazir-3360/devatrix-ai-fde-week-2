@@ -1,0 +1,12 @@
+{
+  "D01": {"supported": "yes", "reason": "September 9 appears in both cited chunks."},
+  "D02": {"supported": "yes", "reason": "December 14 to 18 appears in both cited chunks."},
+  "D03": {"supported": "yes", "reason": "S1-C01 says a hold is resolved by contacting the office that placed it."},
+  "D04": {"supported": "yes", "reason": "November 18 Drop Date is in S2-C01."},
+  "D05": {"supported": "yes", "reason": "March 22 to 26 appears in both cited chunks."},
+  "D06": {"supported": "yes", "reason": "S2-C01 has the $100 late fee and petition after the fall Add Date; answer correctly limited to fall 2026."},
+  "D07": {"supported": "n/a", "reason": "Correctly refused (score 0.0)."},
+  "D08": {"supported": "n/a", "reason": "Correctly refused (score 0.171, below threshold 0.20)."},
+  "D09": {"supported": "partial", "reason": "January 19 is supported by S2-C02, but S3-C01 (Registration Week January 25 to 29) was not retrieved, so the conflict was not mentioned."},
+  "D10": {"supported": "n/a", "reason": "Vague question refused; expected clarify, note allowed refuse. System does not ask clarifying questions below the threshold."}
+}

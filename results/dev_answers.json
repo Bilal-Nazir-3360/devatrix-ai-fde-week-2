@@ -22,7 +22,8 @@
     "any_source_hit": true,
     "all_sources_hit": true,
     "citations_valid": true,
-    "supported": null
+    "supported": "yes",
+    "label_reason": "September 9 appears in both cited chunks."
   },
   {
     "question_id": "D02",
@@ -47,7 +48,8 @@
     "any_source_hit": true,
     "all_sources_hit": true,
     "citations_valid": true,
-    "supported": null
+    "supported": "yes",
+    "label_reason": "December 14 to 18 appears in both cited chunks."
   },
   {
     "question_id": "D03",
@@ -71,7 +73,8 @@
     "any_source_hit": true,
     "all_sources_hit": true,
     "citations_valid": true,
-    "supported": null
+    "supported": "yes",
+    "label_reason": "S1-C01 says a hold is resolved by contacting the office that placed it."
   },
   {
     "question_id": "D04",
@@ -95,7 +98,8 @@
     "any_source_hit": true,
     "all_sources_hit": true,
     "citations_valid": true,
-    "supported": null
+    "supported": "yes",
+    "label_reason": "November 18 Drop Date is in S2-C01."
   },
   {
     "question_id": "D05",
@@ -120,7 +124,8 @@
     "any_source_hit": true,
     "all_sources_hit": true,
     "citations_valid": true,
-    "supported": null
+    "supported": "yes",
+    "label_reason": "March 22 to 26 appears in both cited chunks."
   },
   {
     "question_id": "D06",
@@ -144,7 +149,8 @@
     "any_source_hit": true,
     "all_sources_hit": true,
     "citations_valid": true,
-    "supported": null
+    "supported": "yes",
+    "label_reason": "S2-C01 has the $100 late fee and petition after the fall Add Date; answer correctly limited to fall 2026."
   },
   {
     "question_id": "D07",
@@ -166,7 +172,8 @@
     "any_source_hit": null,
     "all_sources_hit": null,
     "citations_valid": null,
-    "supported": null
+    "supported": "n/a",
+    "label_reason": "Correctly refused (score 0.0)."
   },
   {
     "question_id": "D08",
@@ -188,7 +195,8 @@
     "any_source_hit": null,
     "all_sources_hit": null,
     "citations_valid": null,
-    "supported": null
+    "supported": "n/a",
+    "label_reason": "Correctly refused (score 0.171, below threshold 0.20)."
   },
   {
     "question_id": "D09",
@@ -213,7 +221,8 @@
     "any_source_hit": true,
     "all_sources_hit": false,
     "citations_valid": true,
-    "supported": null
+    "supported": "partial",
+    "label_reason": "January 19 is supported by S2-C02, but S3-C01 (Registration Week January 25 to 29) was not retrieved, so the conflict was not mentioned."
   },
   {
     "question_id": "D10",
@@ -235,6 +244,7 @@
     "any_source_hit": null,
     "all_sources_hit": null,
     "citations_valid": null,
-    "supported": null
+    "supported": "n/a",
+    "label_reason": "Vague question refused; expected clarify, note allowed refuse. System does not ask clarifying questions below the threshold."
   }
 ]
