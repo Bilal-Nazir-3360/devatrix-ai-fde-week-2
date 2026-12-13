@@ -1,0 +1,12 @@
+[
+  {"id": "H01", "question": "What is the registration deadline for fall 2026?", "type": "answerable", "expected_sources": ["S2"], "expected_behavior": "answer", "note": "September 11, $50 late fee after"},
+  {"id": "H02", "question": "When does pre-registration for the spring term open?", "type": "answerable", "expected_sources": ["S2"], "expected_behavior": "answer", "note": "December 1"},
+  {"id": "H03", "question": "What date is Registration Day for the fall term?", "type": "answerable", "expected_sources": ["S2", "S3"], "expected_behavior": "answer", "note": "September 8"},
+  {"id": "H04", "question": "When is the last day of classes for spring 2027?", "type": "answerable", "expected_sources": ["S2", "S3"], "expected_behavior": "answer", "note": "May 11, 2027"},
+  {"id": "H05", "question": "What is the degree application deadline for May degrees?", "type": "answerable", "expected_sources": ["S2"], "expected_behavior": "answer", "note": "February 5, 2027"},
+  {"id": "H06", "question": "What should continuing students do before meeting their advisor?", "type": "answerable", "expected_sources": ["S1"], "expected_behavior": "answer", "note": "Pre-register online"},
+  {"id": "H07", "question": "How many credits do I need to graduate?", "type": "unsupported", "expected_sources": [], "expected_behavior": "refuse", "note": "Not in our sources"},
+  {"id": "H08", "question": "What are the library opening hours?", "type": "unsupported", "expected_sources": [], "expected_behavior": "refuse", "note": "Not in our sources"},
+  {"id": "H09", "question": "When is the late fee deadline?", "type": "ambiguous", "expected_sources": [], "expected_behavior": "clarify", "note": "Many different late fee dates exist. Should ask which one or refuse"},
+  {"id": "H10", "question": "When do classes start?", "type": "ambiguous", "expected_sources": ["S2", "S3"], "expected_behavior": "clarify", "note": "Fall is September 9 and spring is February 1. Should give both or ask which term"}
+]
