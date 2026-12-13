@@ -1,0 +1,239 @@
+[
+  {
+    "question_id": "H01",
+    "type": "answerable",
+    "question": "What is the registration deadline for fall 2026?",
+    "expected_behavior": "answer",
+    "expected_sources": [
+      "S2"
+    ],
+    "note": "September 11, $50 late fee after",
+    "best_score": 0.268,
+    "retrieved": [
+      "S2-C01",
+      "S1-C01",
+      "S2-C02"
+    ],
+    "refused": false,
+    "answer": "The fall 2026 registration deadline is Friday, September 11 [S2-C01].",
+    "error": null,
+    "behavior_ok": true,
+    "any_source_hit": true,
+    "all_sources_hit": true,
+    "citations_valid": true,
+    "supported": null
+  },
+  {
+    "question_id": "H02",
+    "type": "answerable",
+    "question": "When does pre-registration for the spring term open?",
+    "expected_behavior": "answer",
+    "expected_sources": [
+      "S2"
+    ],
+    "note": "December 1",
+    "best_score": 0.478,
+    "retrieved": [
+      "S1-C01",
+      "S2-C01",
+      "S2-C02"
+    ],
+    "refused": false,
+    "answer": "Pre-registration for the spring term begins on Tuesday, December 1 [S2-C01].",
+    "error": null,
+    "behavior_ok": true,
+    "any_source_hit": true,
+    "all_sources_hit": true,
+    "citations_valid": true,
+    "supported": null
+  },
+  {
+    "question_id": "H03",
+    "type": "answerable",
+    "question": "What date is Registration Day for the fall term?",
+    "expected_behavior": "answer",
+    "expected_sources": [
+      "S2",
+      "S3"
+    ],
+    "note": "September 8",
+    "best_score": 0.478,
+    "retrieved": [
+      "S2-C01",
+      "S1-C01",
+      "S2-C02"
+    ],
+    "refused": false,
+    "answer": "Registration Day for the fall term is Tuesday, September 8 [S2-C01].",
+    "error": null,
+    "behavior_ok": true,
+    "any_source_hit": true,
+    "all_sources_hit": false,
+    "citations_valid": true,
+    "supported": null
+  },
+  {
+    "question_id": "H04",
+    "type": "answerable",
+    "question": "When is the last day of classes for spring 2027?",
+    "expected_behavior": "answer",
+    "expected_sources": [
+      "S2",
+      "S3"
+    ],
+    "note": "May 11, 2027",
+    "best_score": 0.404,
+    "retrieved": [
+      "S3-C01",
+      "S2-C02",
+      "S2-C01"
+    ],
+    "refused": false,
+    "answer": "The last day of classes for spring 2027 is Tuesday, May 11 [S3-C01, S2-C02].",
+    "error": null,
+    "behavior_ok": true,
+    "any_source_hit": true,
+    "all_sources_hit": true,
+    "citations_valid": true,
+    "supported": null
+  },
+  {
+    "question_id": "H05",
+    "type": "answerable",
+    "question": "What is the degree application deadline for May degrees?",
+    "expected_behavior": "answer",
+    "expected_sources": [
+      "S2"
+    ],
+    "note": "February 5, 2027",
+    "best_score": 0.307,
+    "retrieved": [
+      "S2-C02",
+      "S2-C01",
+      "S1-C01"
+    ],
+    "refused": false,
+    "answer": "Applications for May degrees are due Friday, February 5, 2027 [S2-C02].",
+    "error": null,
+    "behavior_ok": true,
+    "any_source_hit": true,
+    "all_sources_hit": true,
+    "citations_valid": true,
+    "supported": null
+  },
+  {
+    "question_id": "H06",
+    "type": "answerable",
+    "question": "What should continuing students do before meeting their advisor?",
+    "expected_behavior": "answer",
+    "expected_sources": [
+      "S1"
+    ],
+    "note": "Pre-register online",
+    "best_score": 0.281,
+    "retrieved": [
+      "S1-C01",
+      "S2-C01",
+      "S2-C02"
+    ],
+    "refused": false,
+    "answer": "Continuing students should pre-register online [S1-C01].",
+    "error": null,
+    "behavior_ok": true,
+    "any_source_hit": true,
+    "all_sources_hit": true,
+    "citations_valid": true,
+    "supported": null
+  },
+  {
+    "question_id": "H07",
+    "type": "unsupported",
+    "question": "How many credits do I need to graduate?",
+    "expected_behavior": "refuse",
+    "expected_sources": [],
+    "note": "Not in our sources",
+    "best_score": 0.0,
+    "retrieved": [
+      "S1-C01",
+      "S2-C01",
+      "S2-C02"
+    ],
+    "refused": true,
+    "answer": "Sorry, I could not find this in my sources, so I can't answer it.",
+    "error": null,
+    "behavior_ok": true,
+    "any_source_hit": null,
+    "all_sources_hit": null,
+    "citations_valid": null,
+    "supported": null
+  },
+  {
+    "question_id": "H08",
+    "type": "unsupported",
+    "question": "What is the deadline to pay tuition?",
+    "expected_behavior": "refuse",
+    "expected_sources": [],
+    "note": "Not in our sources",
+    "best_score": 0.171,
+    "retrieved": [
+      "S2-C02",
+      "S2-C01",
+      "S1-C01"
+    ],
+    "refused": true,
+    "answer": "Sorry, I could not find this in my sources, so I can't answer it.",
+    "error": null,
+    "behavior_ok": true,
+    "any_source_hit": null,
+    "all_sources_hit": null,
+    "citations_valid": null,
+    "supported": null
+  },
+  {
+    "question_id": "H09",
+    "type": "ambiguous",
+    "question": "When is the late fee deadline?",
+    "expected_behavior": "clarify",
+    "expected_sources": [],
+    "note": "Many different late fee dates exist. Should ask which one or refuse",
+    "best_score": 0.337,
+    "retrieved": [
+      "S2-C02",
+      "S2-C01",
+      "S1-C01"
+    ],
+    "refused": false,
+    "answer": "The question is too vague. Which late fee or which term are you asking about?",
+    "error": null,
+    "behavior_ok": null,
+    "any_source_hit": null,
+    "all_sources_hit": null,
+    "citations_valid": null,
+    "supported": null
+  },
+  {
+    "question_id": "H10",
+    "type": "ambiguous",
+    "question": "When do classes start?",
+    "expected_behavior": "clarify",
+    "expected_sources": [
+      "S2",
+      "S3"
+    ],
+    "note": "Fall is September 9 and spring is February 1. Should give both or ask which term",
+    "best_score": 0.109,
+    "retrieved": [
+      "S2-C01",
+      "S3-C01",
+      "S2-C02"
+    ],
+    "refused": true,
+    "answer": "Sorry, I could not find this in my sources, so I can't answer it.",
+    "error": null,
+    "behavior_ok": null,
+    "any_source_hit": true,
+    "all_sources_hit": true,
+    "citations_valid": null,
+    "supported": null
+  }
+]
