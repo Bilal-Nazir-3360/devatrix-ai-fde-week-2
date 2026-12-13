@@ -1,0 +1,498 @@
+[
+  {
+    "question_id": "D01",
+    "chunk_size": 100,
+    "expected_sources": [
+      "S2",
+      "S3"
+    ],
+    "top3": [
+      {
+        "chunk_id": "S2-C01",
+        "source_id": "S2",
+        "score": 0.415
+      },
+      {
+        "chunk_id": "S3-C01",
+        "source_id": "S3",
+        "score": 0.394
+      },
+      {
+        "chunk_id": "S3-C02",
+        "source_id": "S3",
+        "score": 0.15
+      }
+    ],
+    "hit": true
+  },
+  {
+    "question_id": "D02",
+    "chunk_size": 100,
+    "expected_sources": [
+      "S2",
+      "S3"
+    ],
+    "top3": [
+      {
+        "chunk_id": "S3-C01",
+        "source_id": "S3",
+        "score": 0.247
+      },
+      {
+        "chunk_id": "S2-C01",
+        "source_id": "S2",
+        "score": 0.227
+      },
+      {
+        "chunk_id": "S2-C02",
+        "source_id": "S2",
+        "score": 0.186
+      }
+    ],
+    "hit": true
+  },
+  {
+    "question_id": "D03",
+    "chunk_size": 100,
+    "expected_sources": [
+      "S1"
+    ],
+    "top3": [
+      {
+        "chunk_id": "S1-C01",
+        "source_id": "S1",
+        "score": 0.296
+      },
+      {
+        "chunk_id": "S1-C02",
+        "source_id": "S1",
+        "score": 0.159
+      },
+      {
+        "chunk_id": "S2-C01",
+        "source_id": "S2",
+        "score": 0.099
+      }
+    ],
+    "hit": true
+  },
+  {
+    "question_id": "D04",
+    "chunk_size": 100,
+    "expected_sources": [
+      "S2"
+    ],
+    "top3": [
+      {
+        "chunk_id": "S2-C01",
+        "source_id": "S2",
+        "score": 0.459
+      },
+      {
+        "chunk_id": "S2-C03",
+        "source_id": "S2",
+        "score": 0.244
+      },
+      {
+        "chunk_id": "S2-C04",
+        "source_id": "S2",
+        "score": 0.14
+      }
+    ],
+    "hit": true
+  },
+  {
+    "question_id": "D05",
+    "chunk_size": 100,
+    "expected_sources": [
+      "S2",
+      "S3"
+    ],
+    "top3": [
+      {
+        "chunk_id": "S2-C04",
+        "source_id": "S2",
+        "score": 0.254
+      },
+      {
+        "chunk_id": "S2-C03",
+        "source_id": "S2",
+        "score": 0.171
+      },
+      {
+        "chunk_id": "S3-C02",
+        "source_id": "S3",
+        "score": 0.165
+      }
+    ],
+    "hit": true
+  },
+  {
+    "question_id": "D06",
+    "chunk_size": 100,
+    "expected_sources": [
+      "S2"
+    ],
+    "top3": [
+      {
+        "chunk_id": "S2-C01",
+        "source_id": "S2",
+        "score": 0.417
+      },
+      {
+        "chunk_id": "S2-C03",
+        "source_id": "S2",
+        "score": 0.303
+      },
+      {
+        "chunk_id": "S2-C04",
+        "source_id": "S2",
+        "score": 0.228
+      }
+    ],
+    "hit": true
+  },
+  {
+    "question_id": "D07",
+    "chunk_size": 100,
+    "expected_sources": [],
+    "top3": [
+      {
+        "chunk_id": "S1-C01",
+        "source_id": "S1",
+        "score": 0.0
+      },
+      {
+        "chunk_id": "S1-C02",
+        "source_id": "S1",
+        "score": 0.0
+      },
+      {
+        "chunk_id": "S2-C01",
+        "source_id": "S2",
+        "score": 0.0
+      }
+    ],
+    "hit": null
+  },
+  {
+    "question_id": "D08",
+    "chunk_size": 100,
+    "expected_sources": [],
+    "top3": [
+      {
+        "chunk_id": "S1-C01",
+        "source_id": "S1",
+        "score": 0.0
+      },
+      {
+        "chunk_id": "S1-C02",
+        "source_id": "S1",
+        "score": 0.0
+      },
+      {
+        "chunk_id": "S2-C01",
+        "source_id": "S2",
+        "score": 0.0
+      }
+    ],
+    "hit": null
+  },
+  {
+    "question_id": "D09",
+    "chunk_size": 100,
+    "expected_sources": [
+      "S2",
+      "S3"
+    ],
+    "top3": [
+      {
+        "chunk_id": "S2-C02",
+        "source_id": "S2",
+        "score": 0.252
+      },
+      {
+        "chunk_id": "S1-C02",
+        "source_id": "S1",
+        "score": 0.173
+      },
+      {
+        "chunk_id": "S1-C01",
+        "source_id": "S1",
+        "score": 0.169
+      }
+    ],
+    "hit": true
+  },
+  {
+    "question_id": "D10",
+    "chunk_size": 100,
+    "expected_sources": [],
+    "top3": [
+      {
+        "chunk_id": "S2-C03",
+        "source_id": "S2",
+        "score": 0.318
+      },
+      {
+        "chunk_id": "S2-C01",
+        "source_id": "S2",
+        "score": 0.114
+      },
+      {
+        "chunk_id": "S1-C01",
+        "source_id": "S1",
+        "score": 0.0
+      }
+    ],
+    "hit": null
+  },
+  {
+    "question_id": "D01",
+    "chunk_size": 200,
+    "expected_sources": [
+      "S2",
+      "S3"
+    ],
+    "top3": [
+      {
+        "chunk_id": "S3-C01",
+        "source_id": "S3",
+        "score": 0.37
+      },
+      {
+        "chunk_id": "S2-C01",
+        "source_id": "S2",
+        "score": 0.258
+      },
+      {
+        "chunk_id": "S2-C02",
+        "source_id": "S2",
+        "score": 0.082
+      }
+    ],
+    "hit": true
+  },
+  {
+    "question_id": "D02",
+    "chunk_size": 200,
+    "expected_sources": [
+      "S2",
+      "S3"
+    ],
+    "top3": [
+      {
+        "chunk_id": "S2-C01",
+        "source_id": "S2",
+        "score": 0.228
+      },
+      {
+        "chunk_id": "S3-C01",
+        "source_id": "S3",
+        "score": 0.182
+      },
+      {
+        "chunk_id": "S2-C02",
+        "source_id": "S2",
+        "score": 0.06
+      }
+    ],
+    "hit": true
+  },
+  {
+    "question_id": "D03",
+    "chunk_size": 200,
+    "expected_sources": [
+      "S1"
+    ],
+    "top3": [
+      {
+        "chunk_id": "S1-C01",
+        "source_id": "S1",
+        "score": 0.318
+      },
+      {
+        "chunk_id": "S2-C01",
+        "source_id": "S2",
+        "score": 0.154
+      },
+      {
+        "chunk_id": "S2-C02",
+        "source_id": "S2",
+        "score": 0.07
+      }
+    ],
+    "hit": true
+  },
+  {
+    "question_id": "D04",
+    "chunk_size": 200,
+    "expected_sources": [
+      "S2"
+    ],
+    "top3": [
+      {
+        "chunk_id": "S2-C01",
+        "source_id": "S2",
+        "score": 0.278
+      },
+      {
+        "chunk_id": "S2-C02",
+        "source_id": "S2",
+        "score": 0.246
+      },
+      {
+        "chunk_id": "S1-C01",
+        "source_id": "S1",
+        "score": 0.096
+      }
+    ],
+    "hit": true
+  },
+  {
+    "question_id": "D05",
+    "chunk_size": 200,
+    "expected_sources": [
+      "S2",
+      "S3"
+    ],
+    "top3": [
+      {
+        "chunk_id": "S2-C02",
+        "source_id": "S2",
+        "score": 0.267
+      },
+      {
+        "chunk_id": "S3-C01",
+        "source_id": "S3",
+        "score": 0.165
+      },
+      {
+        "chunk_id": "S2-C01",
+        "source_id": "S2",
+        "score": 0.035
+      }
+    ],
+    "hit": true
+  },
+  {
+    "question_id": "D06",
+    "chunk_size": 200,
+    "expected_sources": [
+      "S2"
+    ],
+    "top3": [
+      {
+        "chunk_id": "S2-C02",
+        "source_id": "S2",
+        "score": 0.343
+      },
+      {
+        "chunk_id": "S2-C01",
+        "source_id": "S2",
+        "score": 0.31
+      },
+      {
+        "chunk_id": "S1-C01",
+        "source_id": "S1",
+        "score": 0.205
+      }
+    ],
+    "hit": true
+  },
+  {
+    "question_id": "D07",
+    "chunk_size": 200,
+    "expected_sources": [],
+    "top3": [
+      {
+        "chunk_id": "S1-C01",
+        "source_id": "S1",
+        "score": 0.0
+      },
+      {
+        "chunk_id": "S2-C01",
+        "source_id": "S2",
+        "score": 0.0
+      },
+      {
+        "chunk_id": "S2-C02",
+        "source_id": "S2",
+        "score": 0.0
+      }
+    ],
+    "hit": null
+  },
+  {
+    "question_id": "D08",
+    "chunk_size": 200,
+    "expected_sources": [],
+    "top3": [
+      {
+        "chunk_id": "S1-C01",
+        "source_id": "S1",
+        "score": 0.0
+      },
+      {
+        "chunk_id": "S2-C01",
+        "source_id": "S2",
+        "score": 0.0
+      },
+      {
+        "chunk_id": "S2-C02",
+        "source_id": "S2",
+        "score": 0.0
+      }
+    ],
+    "hit": null
+  },
+  {
+    "question_id": "D09",
+    "chunk_size": 200,
+    "expected_sources": [
+      "S2",
+      "S3"
+    ],
+    "top3": [
+      {
+        "chunk_id": "S1-C01",
+        "source_id": "S1",
+        "score": 0.25
+      },
+      {
+        "chunk_id": "S2-C01",
+        "source_id": "S2",
+        "score": 0.238
+      },
+      {
+        "chunk_id": "S2-C02",
+        "source_id": "S2",
+        "score": 0.111
+      }
+    ],
+    "hit": true
+  },
+  {
+    "question_id": "D10",
+    "chunk_size": 200,
+    "expected_sources": [],
+    "top3": [
+      {
+        "chunk_id": "S2-C02",
+        "source_id": "S2",
+        "score": 0.171
+      },
+      {
+        "chunk_id": "S2-C01",
+        "source_id": "S2",
+        "score": 0.063
+      },
+      {
+        "chunk_id": "S1-C01",
+        "source_id": "S1",
+        "score": 0.0
+      }
+    ],
+    "hit": null
+  }
+]
